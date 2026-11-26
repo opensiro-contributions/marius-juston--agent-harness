@@ -2,8 +2,8 @@
   "schema_version": 1,
   "original_repository": "Marius-Juston/agent-harness",
   "working_fork": "opensiro-contributions/marius-juston--agent-harness",
-  "attention": "DORMANT",
-  "owner_control": "PAUSE",
-  "last_event_id": "20261126T114151Z--roadmap-bootstrap",
-  "updated_at": "2026-11-26T11:41:51Z"
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "last_event_id": "20261126T114641Z--owner-resume",
+  "updated_at": "2026-11-26T11:46:41Z"
 }

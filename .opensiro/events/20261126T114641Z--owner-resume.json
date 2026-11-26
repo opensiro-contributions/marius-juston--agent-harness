@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "20261126T114641Z--owner-resume",
+  "recorded_at": "2026-11-26T11:46:41Z",
+  "actor": "xLagerFeuer (explicit owner instruction in current chat)",
+  "kind": "DECISION",
+  "decision": "RESUME",
+  "case_id": "downstream-release-adaptation-s4-20261126",
+  "previous_event_id": "20261126T114151Z--roadmap-bootstrap",
+  "owner_control": "ALLOW",
+  "attention": "ACTIVE",
+  "evidence_urls": [
+    "https://github.com/opensiro-contributions/marius-juston--agent-harness/commit/d13bf61a760281733de05b2e4547c03be2b56960"
+  ],
+  "next_action": "Complete publication readiness checks for comment on original #99; separate exact public consent required."
+}
