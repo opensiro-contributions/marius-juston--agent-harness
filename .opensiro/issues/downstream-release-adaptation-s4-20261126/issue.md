@@ -63,7 +63,7 @@ NOT_MEASURED; compare matched manual vs proposed path, including review and main
 ## 8. Decision / handoff
 **Proposal-stage decision:** GO
 **Research disposition:** NEEDS_EVIDENCE
-**Decision reason / next permitted step:** source-grounded design; explicit owner RESUME before approval gate. No outreach.
+**Decision reason / next permitted step:** source-grounded design; owner RESUME recorded; exact comment approval remains separate. No outreach.
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md), [roadmap.md](roadmap.md).
 **Rights and publication:** MIT; research-first design policy; #99 open unlocked; exact separate approval and live history required.
 **AI disclosure:** AI-assisted; no independent review or executed tests.

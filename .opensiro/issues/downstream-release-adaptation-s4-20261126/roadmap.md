@@ -14,7 +14,7 @@
 - System in focus: one downstream installed devkit, harness-ops plugin and Copier project; external Claude/GitHub and upstream fleet governance excluded.
 - Repository-wide source map: https://github.com/Marius-Juston/agent-harness/blob/ee3deda591ccbed971edce7649a98709ee67ba77/README.md ; targeted devkit board/workflow/autopilot/setup/release/research, plugin lead/research/reviewer, template and contributor policies. 99 changed files since historical review; not exhaustive or a regrade.
 ## Rights and authority
-MIT; https://github.com/Marius-Juston/agent-harness/blob/ee3deda591ccbed971edce7649a98709ee67ba77/CONTRIBUTING.md requires research-first for design and measurable DONE WHEN. No separate CLA/DCO found in bounded policy scan. New verified fork opensiro-contributions/marius-juston--agent-harness, generic slug belongs to another original. Initial PAUSE/DORMANT outside #58 activated queue; no publication consent.
+MIT; https://github.com/Marius-Juston/agent-harness/blob/ee3deda591ccbed971edce7649a98709ee67ba77/CONTRIBUTING.md requires research-first for design and measurable DONE WHEN. No separate CLA/DCO found in bounded policy scan. New verified fork opensiro-contributions/marius-juston--agent-harness, generic slug belongs to another original. Initial PAUSE/DORMANT outside #58 activated queue; explicit owner RESUME recorded at 06954d2c457f9cf0999fe1eda2156a418fa5d851, now ACTIVE/ALLOW. No external publication consent.
 ## Existing work / overlap
 #99 open unlocked, zero comments: weekly detection and deduplicated update issue https://github.com/Marius-Juston/agent-harness/issues/99. #505 fleet visibility https://github.com/Marius-Juston/agent-harness/issues/505; #659 release-side fixture https://github.com/Marius-Juston/agent-harness/issues/659; #60 release-please; #163/#400 shipped copier fix; #695/#696 release. Zero open PRs. Bounded upgrade/copier issue and PR search. https://github.com/Marius-Juston/agent-harness/blob/ee3deda591ccbed971edce7649a98709ee67ba77/devkit/setup.py stale-tag warnings; https://github.com/Marius-Juston/agent-harness/blob/ee3deda591ccbed971edce7649a98709ee67ba77/README.md manual update; https://github.com/Marius-Juston/agent-harness/blob/ee3deda591ccbed971edce7649a98709ee67ba77/plugins/harness-ops/skills/lead/SKILL.md current dispatch. Research answers assigned questions, not confirmed prospective decision closure.
 ## Function ownership
@@ -55,4 +55,12 @@ Compare manual and proposed path including review, tests and maintenance.
 - Research disposition: NEEDS_EVIDENCE
 - Result: NEEDS_EVIDENCE
 - External issue: DRAFT — NOT PUBLISHED
-Recommended additive comment on #99; fork Issues disabled; restrictive bootstrap and live history/approval gate block publication. No code/test/grade changes.
+Recommended additive comment on #99; fork Issues disabled; owner resumed, exact approval remains separate. No code/test/grade changes.
+
+- Publication review source HEAD: ee3deda591ccbed971edce7649a98709ee67ba77
+- Publication review action: original_issue_comment
+- Publication review destination: https://github.com/Marius-Juston/agent-harness/issues/99
+- Publication review title SHA256: 9d36eda021070979c70889c09fda9c281b78c22ae6195b496761a2f984f6782f
+- Publication review history SHA256: fe773b6069dc6cc49b9c5e28548d2153e3b66de7f70631a6318f7bc738953e7f
+- Publication review resolution: REUSE_EXISTING
+- Publication review rationale: #99 is open, unlocked, zero comments; covers weekly release detection and dedup, not the proposed scoped readiness choice and feedback. #505 fleet visibility, #659 upstream release rehearsal, #163/#400 pin fix, #695/#696 release are complementary. Reviewed search matches #120 body limits, #169/#196/#29/#416 reuse research, #234 link sweep, #50 security lint, PR #116 template transfer and PR #237 decision drift; none supplies same downstream prospective decision/return. PR #237 discusses provider-version canaries and skew, not this exact release-choice contract. No open PRs at review. Bounded history scan complete, no case/archive publication; native comment novelty classifier intentionally HISTORY_UNVERIFIED; direct target and all comments checked, publisher-comment search returned zero. No claim of exhaustive novelty. Research hypothesis, reuse rather than new issue; promotion reserved to owner.

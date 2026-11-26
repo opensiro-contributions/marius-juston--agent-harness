@@ -48,7 +48,7 @@
 **Validation state:** NOT_RUN.
 **Ownership of truth:** Profile semantics, Skills methodology, Index grades, original code, roadmap receipt.
 **Cost status:** NOT_MEASURED.
-**Next permitted action:** owner RESUME then history and exact comment approval.
+**Next permitted action:** owner resumed; exact comment approval after committed history verification.
 **Human backlink:** [issue.md](issue.md).
 **case receipt:** [roadmap.md](roadmap.md).
 **AI disclosure:** AI-assisted; no independent review or tests.
