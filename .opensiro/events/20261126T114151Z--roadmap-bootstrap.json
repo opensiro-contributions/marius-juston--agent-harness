@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "20261126T114151Z--roadmap-bootstrap",
+  "recorded_at": "2026-11-26T11:41:51Z",
+  "actor": "OpenSiro AI-assisted roadmap executor via Siro VM",
+  "kind": "DECISION",
+  "case_id": "downstream-release-adaptation-s4-20261126",
+  "decision": "INITIAL_BOOTSTRAP_PAUSE_DORMANT",
+  "evidence_urls": [
+    "https://github.com/opensiro/upstream/blob/552bd9b9ea453692f363f03bf335b2b886e73ff0/PROTOCOL.md#architecture-first-upstream-roadmap-ownerrepo-plan-only",
+    "https://github.com/Marius-Juston/agent-harness/issues/99"
+  ],
+  "next_action": "Owner RESUME before further effectful work; exact public comment consent separately."
+}

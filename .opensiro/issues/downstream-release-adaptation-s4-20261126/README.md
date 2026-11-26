@@ -1,0 +1,2 @@
+# agent-harness downstream release readiness
+Original https://github.com/Marius-Juston/agent-harness; fork opensiro-contributions/marius-juston--agent-harness; current HEAD ee3deda591ccbed971edce7649a98709ee67ba77. [roadmap.md](roadmap.md), [issue.md](issue.md), [constructor-sufficiency.md](constructor-sufficiency.md). GO / NEEDS_EVIDENCE; NOT PUBLISHED. [Comment draft](maintainer-comment-draft.md) on #99; bootstrap PAUSE/DORMANT pending explicit RESUME. No public fork Issues.
