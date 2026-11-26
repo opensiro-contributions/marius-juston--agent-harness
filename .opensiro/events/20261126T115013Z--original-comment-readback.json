@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "20261126T115013Z--original-comment-readback",
+  "recorded_at": "2026-11-26T11:50:13Z",
+  "actor": "xLagerFeuer (owner-approved AI-assisted executor via Siro VM)",
+  "kind": "EXTERNAL_COMMENT_VERIFIED",
+  "case_id": "downstream-release-adaptation-s4-20261126",
+  "decision": "ORIGINAL_ISSUE_COMMENT_PUBLISHED_VERIFIED",
+  "original_comment_url": "https://github.com/Marius-Juston/agent-harness/issues/99#issuecomment-7191227168",
+  "original_issue_url_context": "https://github.com/Marius-Juston/agent-harness/issues/99",
+  "comment_id": 7191227168,
+  "body_sha256": "d15d622c95ab455a99fd94c75cd2f05caf8f1d36ea20868d574ca3d5a8da8401",
+  "approved_case_ref": "33a05d3d83758c8e67ddbf11e7ce8727db7c8c73",
+  "previous_event_id": "20261126T114641Z--owner-resume",
+  "evidence_urls": [
+    "https://github.com/Marius-Juston/agent-harness/issues/99#issuecomment-7191227168"
+  ],
+  "next_action": "Observe maintainer feedback; further outreach requires separate exact consent."
+}
